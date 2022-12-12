@@ -8,4 +8,4 @@ Hier kan je de custom properties zien die we aangemaakt hebben voor een slimmere
 
 ![image](https://user-images.githubusercontent.com/112856021/207027880-cf11fc0e-f2e1-4615-87c8-b7362d6d3715.png)
 
-Ook zorgde we voor betere structuur door boven alle css delen een kopje te geven. Hierdoor kan je zien waar het gedeelte overgaat voor het geval je bijvoorbeeld iets zoekt in je css bestand.
+Ook zorgde we voor betere structuur door boven alle css delen een kopje te geven. Hierdoor kan je zien waar het gedeelte overgaat. Dit helpt voor het geval je bijvoorbeeld iets zoekt in je css bestand en je niet weet waar je moet kijken.
